@@ -1,0 +1,27 @@
+prefix: ""
+directory: "./logs"
+filename: "server"
+level: "debug"
+format: "console"
+time-layout: "2006-01-02 15:04:05.000"
+
+# Basic settings
+disable-caller: false
+disable-stacktrace: false
+disable-split-error: false
+console_output: true
+
+# File rotation
+max-size: 100
+max-backups: 5
+compress: false
+
+# Sampling (reduces log volume in high-traffic scenarios)
+enable-sampling: false
+sample-initial: 100
+sample-thereafter: 1000
+
+keys:
+  qweather:
+    amap_web_key: "xxxxxx"
+    amap_web_private_key: "xxxxxx"
